@@ -1,0 +1,21 @@
+name: NOVORTEXBoost
+options:
+  bundleIdPrefix: com.novortex
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  NOVORTEXBoost:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.novortex.boost
+        PRODUCT_NAME: NOVORTEX BOOST
+        INFOPLIST_KEY_CFBundleDisplayName: NOVORTEX BOOST
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+        CODE_SIGNING_ALLOWED: NO
